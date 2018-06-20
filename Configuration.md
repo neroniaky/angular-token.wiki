@@ -1,4 +1,3 @@
-## Configuration
 Configuration options can be passed as `AngularTokenOptions` via `forRoot()`.
 
 ### Default Configuration
