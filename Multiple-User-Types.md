@@ -12,7 +12,7 @@ this.tokenService.init({
 });
 
 this.tokenService.signIn({
-    email:    'example@example.com',
+    login:    'example@example.com',
     password: 'secretPassword',
     userType: 'ADMIN'
 })
