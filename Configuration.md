@@ -71,16 +71,18 @@ Configuration options can be passed as `AngularTokenOptions` via `forRoot()`.
 | `globalOptions?: GlobalOptions`         | Allows the configuration of global options (see below) |
 
 ### OAuth options
-| `oAuthPaths?: { [key:string]: string }` | Sets paths for sign in with OAuth        |
-| `oAuthCallbackPath?:  string`           | Sets path for OAuth sameWindow callback  |
+| Options                                 | Description                                     |
+| --------------------------------------- | ----------------------------------------------- |
+| `oAuthPaths?: { [key:string]: string }` | Sets paths for sign in with OAuth               |
+| `oAuthCallbackPath?:  string`           | Sets path for OAuth sameWindow callback         |
 | `oAuthBase?: string`                    | Configure the OAuth server (used for backends on a different url) |
-| `oAuthWindowType?:`string`              | Window type for Oauth authentication     |
+| `oAuthWindowType?:`string`              | Window type for Oauth authentication            |
 | `oAuthWindowOptions?: { [key:string]: string }` | Set additional options to pass into `window.open()` |
 
 ### Global options
-| Options                               | Description                                     |
-| ------------------------------------- | ----------------------------------------------- |
-| `headers?: { [key:string]: string; }` | Define custom global headers as hashmap. Be careful when overwriting the default options, `devise token auth` will refuse requests without the `Content-Type`-Header set |
+| Options                                 | Description                                     |
+| --------------------------------------- | ----------------------------------------------- |
+| `headers?: { [key:string]: string; }`   | Define custom global headers as hashmap. Be careful when overwriting the default options, `devise token auth` will refuse requests without the `Content-Type`-Header set |
 
 Further information on paths/routes can be found at
 [devise token auth](https://github.com/lynndylanhurley/devise_token_auth#usage-tldr).
