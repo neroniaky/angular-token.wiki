@@ -66,7 +66,34 @@ constructor(private tokenService: Angular2TokenService) {
 })
 ```
 
-### 4. Use regular HttpClient calls 
+### 4. Update '.signIn()', '.register()' and '.resetPassword()' to use 'login' rather than 'email'. 
+To allow for more flexibility in the login, we changed the models to accept 'login' rather than 'email'.
+
+#### Before:
+```js
+constructor(private tokenService: Angular2TokenService) { }
+
+this.tokenService.signIn({
+    email:    'example@example.org',
+    password: 'secretPassword'
+}).subscribe(
+    res =>      console.log(res),
+    error =>    console.log(error)
+);
+```
+
+#### After:
+```js
+this.tokenService.signIn({
+    login:    'example@example.org',
+    password: 'secretPassword'
+}).subscribe(
+    res =>      console.log(res),
+    error =>    console.log(error)
+);
+```
+
+### 5. Use regular HttpClient calls 
 Replace all tokenService wrapper calls (get, post, put, delete, etc) with regular HttpClient calls.
 
 #### Before:
