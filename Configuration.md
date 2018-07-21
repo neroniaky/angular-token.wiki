@@ -34,13 +34,6 @@ Configuration options can be passed as `AngularTokenOptions` via `forRoot()`.
 
             userTypes?:                 null,
             loginField?:                string;
-
-            globalOptions: {
-                headers: {
-                    'Content-Type':     'application/json',
-                    'Accept':           'application/json'
-                }
-            }
         });
     }
 }
