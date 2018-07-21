@@ -68,7 +68,6 @@ Configuration options can be passed as `AngularTokenOptions` via `forRoot()`.
 | `signOutFailedValidate?: boolean`       | Signs user out when validation returns a 401 status |
 | `userTypes?: UserTypes[]`               | Allows the configuration of multiple user types (see [Multiple User Types](#multiple-user-types)) |
 | `loginField?: string`                   | Allows the ability to configure a custom login field. Defaults to 'email' |
-| `globalOptions?: GlobalOptions`         | Allows the configuration of global options (see below) |
 
 ### OAuth options
 | Options                                 | Description                                     |
@@ -78,11 +77,6 @@ Configuration options can be passed as `AngularTokenOptions` via `forRoot()`.
 | `oAuthBase?: string`                    | Configure the OAuth server (used for backends on a different url) |
 | `oAuthWindowType?:`string`              | Window type for Oauth authentication            |
 | `oAuthWindowOptions?: { [key:string]: string }` | Set additional options to pass into `window.open()` |
-
-### Global options
-| Options                                 | Description                                     |
-| --------------------------------------- | ----------------------------------------------- |
-| `headers?: { [key:string]: string; }`   | Define custom global headers as hashmap. Be careful when overwriting the default options, `devise token auth` will refuse requests without the `Content-Type`-Header set |
 
 Further information on paths/routes can be found at
 [devise token auth](https://github.com/lynndylanhurley/devise_token_auth#usage-tldr).
