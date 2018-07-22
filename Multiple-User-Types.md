@@ -21,7 +21,7 @@ this.tokenService.currentUserType; // ADMIN
 ```
 
 ## Showing/Hiding Elements based on UserType
-When wanting to show or hide certain elements based on the UserRole, the following snippet can be used as guideline.
+When wanting to show or hide certain elements based on the UserRole, the following directive can be used as guideline.
 
 ```javascript
 import { Directive, Input, OnInit, TemplateRef, ViewContainerRef } from '@angular/core';
