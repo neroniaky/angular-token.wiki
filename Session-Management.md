@@ -108,12 +108,12 @@ this.tokenService.updatePassword({
 ## .resetPassword()
 Request a password reset from the server.
 
-`resetPassword({email: string, userType?: string}): Observable<Response>`
+`resetPassword({login: string, userType?: string}): Observable<Response>`
 
 #### Example:
 ```javascript
 this.tokenService.resetPassword({
-    email: 'example@example.org',
+    login: 'example@example.org',
 }).subscribe(
     res =>      console.log(res),
     error =>    console.log(error)
