@@ -1,4 +1,4 @@
-More advanced methods can be used if a higher degree of customization is required.
+More advanced methods can be used if a higher degree of customisation is required.
 
 ## .userSignedIn()
 Returns `true` if a user is signed in. It does not distinguish between user types.
@@ -29,9 +29,11 @@ Returns current authentication data which are used to set auth headers.
 get currentAuthData(): AuthData
 ```
 
-## .currentAuthHeaders
-Returns current authentication data as an HTTP ready Header object.
+## .tokenOptions
+Sets or returns the current Options.
 
 ```js
-get currentAuthHeaders(): Header
+get tokenOptions(): AngularTokenOptions
+
+set tokenOptions(options: AngularTokenOptions)
 ```
